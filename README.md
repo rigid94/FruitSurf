@@ -40,8 +40,14 @@ A video on a page shows as a card with a play button. Click it to play.
 
 ## State
 
-Version 0.3. Browsing over HTTPS works on a PS5 with GTA VI 1.002.001. Video passes the PC tests and has not been
+Version 0.3. Browsing over HTTPS works on a PS5 with GTA VI 1.002.001 (seen with 0.2; 0.3 adds only the home icon). Video passes the PC tests and has not been
 confirmed on the console yet, and that goes for its sound too.
+
+## Installing
+
+Send `install-fruitsurf.elf` from the [latest release](https://github.com/rigid94/FruitSurf/releases/latest) to the
+console's ELF loader (port 9021) with FruitBasket 0.3.0 or newer running and the game closed. It takes one of
+FruitBasket's app slots. See Licenses below before passing the file on.
 
 ## Building
 
@@ -54,9 +60,6 @@ Needs Docker and FruitBasket's source (v0.3.0) next to this folder as `..\FruitB
 .\build.ps1 setup-pc   once, for the tests: the same for the PC
 .\build.ps1 test       the PC tests
 ```
-
-Send the installer to the console's ELF loader (port 9021) with FruitBasket 0.3.0 or newer running and the game closed.
-It takes one of FruitBasket's app slots.
 
 The tests run the whole app on the PC against a local web server: pages, redirects, cookies, the ad block, the pointer,
 and videos with seeking, with the index at the end of the file, without sound, and from a server that ignores ranges.
@@ -87,5 +90,7 @@ This repository holds no third-party code. The build fetches it:
 | FreeType, libpng, zlib, libjpeg-turbo, expat | their own permissive licenses |
 | DejaVu fonts, StevenBlack/hosts | their own free licenses |
 
-A compiled FruitSurf contains both NetSurf (GPL version 2 only) and GPL-3.0 code. Those two licenses don't allow
-passing the combined program on, so build it yourself for your own console.
+A compiled FruitSurf contains both NetSurf (GPL version 2 only) and GPL-3.0 code (the two SDKs). Those licenses are not
+compatible with each other for a combined program. The installer on the releases page is offered with that known and
+unresolved; if you hold copyright in any of that code and object, open an issue and it comes down. Building it yourself
+for your own console is always fine.
