@@ -40,8 +40,8 @@ A video on a page shows as a card with a play button. Click it to play.
 
 ## State
 
-Version 0.3. Browsing over HTTPS works on a PS5 with GTA VI 1.002.001 (seen with 0.2; 0.3 adds only the home icon). Video passes the PC tests and has not been
-confirmed on the console yet, and that goes for its sound too.
+Version 0.3, the build on the releases page, runs on a PS5 with GTA VI 1.002.001: browsing over HTTPS and MP4 video
+both work there. The video's sound output opens on the console; whether it is heard in the game is not confirmed yet.
 
 ## Installing
 
