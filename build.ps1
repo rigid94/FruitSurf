@@ -4,14 +4,14 @@
 #   .\build.ps1 release         build\install-fruitsurf.elf, the installer
 #   .\build.ps1 setup-pc        once, for the tests: the same for the PC
 #   .\build.ps1 test            the PC tests
-# Docker Desktop must be running. The app builds against FruitBasket's SDK: clone FruitBasket v0.3.0 next to this
+# Docker Desktop must be running. The app builds against FruitBasket's SDK: clone FruitBasket v0.3.3 next to this
 # folder (..\FruitBasket), or set $env:FRUITBASKET to where it is. Sources and objects of the engine live in the Docker
 # volume "fruitsurf-work" (or $env:FRUITSURF_WORK). $env:J: parallel jobs, 2 unless set.
 $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $fb = if ($env:FRUITBASKET) { $env:FRUITBASKET } else { Join-Path $here '..\FruitBasket' }
 if (-not (Test-Path (Join-Path $fb 'sdk\app.mk'))) {
-    throw "FruitBasket not found at $fb. Run: git clone --branch v0.3.0 https://github.com/hadobedo/FruitBasket `"$fb`""
+    throw "FruitBasket not found at $fb. Run: git clone --branch v0.3.3 https://github.com/hadobedo/FruitBasket `"$fb`""
 }
 $fb = (Resolve-Path $fb).Path
 $work = if ($env:FRUITSURF_WORK) { $env:FRUITSURF_WORK } else { 'fruitsurf-work' }

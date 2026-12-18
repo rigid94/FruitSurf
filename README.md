@@ -51,7 +51,7 @@ FruitBasket's app slots. See Licenses below before passing the file on.
 
 ## Building
 
-Needs Docker and FruitBasket's source (v0.3.0) next to this folder as `..\FruitBasket`, or `FRUITBASKET` set to it.
+Needs Docker and FruitBasket's source (v0.3.3) next to this folder as `..\FruitBasket`, or `FRUITBASKET` set to it.
 
 ```
 .\build.ps1 setup      once: FFmpeg's libraries and the browser engine for the PS5 (fetches their sources)

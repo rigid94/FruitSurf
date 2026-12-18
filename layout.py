@@ -10,7 +10,7 @@ from phonekit.ui import LP, bind_alpha, bind_text, image, label, merge, panel, r
 
 # The home icon (our own drawing, tools/make_icon.py); glyph: until it loads.
 ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'icon.png')
-app = App(name='FruitSurf', slug='fruitsurf', glyph='APP_ICON_AI_ASSISTANT_SMALL', icon=ICON, version='0.3', author='rigid94',
+app = App(name='FruitSurf', slug='fruitsurf', glyph='APP_ICON_AI_ASSISTANT_SMALL', icon=ICON, version='0.3.1', author='rigid94',
           description='A small web browser with ad block and MP4 video', header=False, **look.app_args())
 app.circle_int()   # INT_CIRCLE_APP: 1 while a video is up, when Circle closes the video instead of the app
 VIDEO, STATE, TIME = app.int('video', max=1), app.text('video_state'), app.text('video_time')
